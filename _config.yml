@@ -5,13 +5,15 @@
 # For technical reasons, this file is *NOT* reloaded automatically when you use
 # `jekyll serve -l -H localhost`. If you change this file, please restart the 
 # server process.
+titles_from_headings:
+  enabled: false
 
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Maitreya (Ray) Sawai"
+title                    : "Maitreya Sawai"
 title_separator          : "-"
-name                     : &name "Maitreya (Ray) Sawai"
+name                     : &name "Maitreya Sawai"
 description              : &description "Maitreya Sawai, PhD Student, Security & Machine Learning"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://maitreyasawai.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
@@ -24,7 +26,7 @@ repository               : "maitreyasawai/maitreyasawai.github.io"
 author:
   # Biographic information
   avatar           : "msray.jpg"
-  name             : "Maitreya (Ray) Sawai"
+  name             : "Maitreya Sawai"
   pronouns         : # example: "she/her"  
   bio              : "PhD Student, Security & Machine Learning"
   location         : # empty
@@ -35,7 +37,7 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : ""
+  googlescholar    : "https://scholar.google.com/citations?user=_l_YgjgAAAAJ&hl=en"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : "https://orcid.org/0009-0006-3651-2747"
@@ -51,7 +53,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "https://github.com/maitreyasawai"
+  github           : "maitreyasawai"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -66,7 +68,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "https://www.linkedin.com/in/maitreya-sawai-38935921a/" # Username
+  linkedin         : "maitreya-sawai-38935921a" # Username
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
